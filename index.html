@@ -7,15 +7,15 @@
 <meta name="description" content="Skinyz: Instagram, Spotify, SoundCloud, press kit, management y booking.">
 <meta name="theme-color" content="#3a3631">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd21f'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' text-anchor='middle' fill='%23111'%3ES%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="/landing/fondo.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/landing/fondo-2.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Playfair+Display:wght@900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Playfair+Display:wght@900&family=Oswald:wght@500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html,body{height:100%;background:#3a3631;overflow:hidden}
-.fill{position:fixed;inset:0;background:url(/landing/fondo-blur.jpg) center/cover no-repeat;display:none}
+.fill{position:fixed;inset:0;background:url(/landing/fondo-blur-2.jpg) center/cover no-repeat;display:none}
 .ancho .fill{display:block}
 #escena{position:fixed;left:0;top:0;width:100vw;aspect-ratio:1449/2576}
 #escena>img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
@@ -28,12 +28,18 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 .movil:focus-visible{transform:translate(-50%,-50%) rotate(16deg) scale(1.08);filter:brightness(1.12)}
 @media (hover:hover){.movil:hover{transform:translate(-50%,-50%) rotate(16deg) scale(1.08);filter:brightness(1.12)}}
 .movil:focus-visible{outline:2px solid #fff}
-.ipod{position:absolute;left:20%;top:52%;width:14%;aspect-ratio:300/260;transform:translate(-50%,-50%) rotate(-10deg);transition:transform .25s ease,filter .25s ease;outline-offset:6px}
+.ipod{cursor:pointer;position:absolute;left:20%;top:52%;width:14%;aspect-ratio:300/260;transform:translate(-50%,-50%) rotate(-10deg);transition:transform .25s ease,filter .25s ease;outline-offset:6px}
 .ipod svg{display:block;width:100%;height:100%;overflow:visible;}
 .ipod:focus-visible{transform:translate(-50%,-50%) rotate(-10deg) scale(1.08);filter:brightness(1.1)}
 @media (hover:hover){.ipod:hover{transform:translate(-50%,-50%) rotate(-10deg) scale(1.08);filter:brightness(1.1)}}
 .ipod:focus-visible{outline:2px solid #fff}
-.revista{position:absolute;left:27%;top:12%;width:19%;aspect-ratio:3/4;transform:translate(-50%,-50%) rotate(-8deg);perspective:calc(var(--rw)*5);cursor:pointer;transition:transform .25s ease,filter .25s ease;outline-offset:6px}
+.tv{position:absolute;left:70%;top:11%;width:27%;aspect-ratio:300/230;transform:translate(-50%,-50%) rotate(-13deg);cursor:pointer;transition:transform .25s ease,filter .25s ease;outline-offset:8px;display:block}
+.tv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tv .cuerpo-tv{filter:drop-shadow(calc(var(--tw)*-.035) calc(var(--tw)*.055) calc(var(--tw)*.045) rgba(0,0,0,.62))}
+.tv canvas{position:absolute;left:8%;top:10.43%;width:62%;height:79.13%;border-radius:14%/14.3%;image-rendering:pixelated;background:#222}
+.tv:focus-visible{transform:translate(-50%,-50%) rotate(-13deg) scale(1.04);filter:brightness(1.08);outline:2px solid #fff}
+@media (hover:hover){.tv:hover{transform:translate(-50%,-50%) rotate(-13deg) scale(1.04);filter:brightness(1.08)}}
+.revista{position:absolute;left:81%;top:33.5%;width:12.5%;aspect-ratio:3/4;transform:translate(-50%,-50%) rotate(-8deg);perspective:calc(var(--rw)*5);cursor:pointer;transition:transform .25s ease,filter .25s ease;outline-offset:6px}
 .revista:focus-visible{transform:translate(-50%,-50%) rotate(-8deg) scale(1.05);filter:brightness(1.06)}
 @media (hover:hover){.revista:hover{transform:translate(-50%,-50%) rotate(-8deg) scale(1.05);filter:brightness(1.06)}}
 .revista:focus-visible{outline:2px solid #fff}
@@ -52,7 +58,7 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 .pags .cols p{margin:0 0 .6em}
 .pags .cols p:first-child::first-letter{float:left;font:900 calc(var(--rw)*.075)/.8 "Playfair Display",Georgia,serif;margin:.06em .08em 0 0;color:#111}
 .pags figure{margin:0 0 .6em;break-inside:avoid}
-.pags figure div{aspect-ratio:4/5;background:url(/landing/fondo-blur.jpg) 50% 30%/170% no-repeat}
+.pags figure div{aspect-ratio:4/5;background:url(/landing/fondo-blur-2.jpg) 50% 30%/170% no-repeat}
 .pags figcaption{font:italic calc(var(--rw)*.019)/1.2 Georgia,serif;color:#777;margin-top:.3em}
 .pags blockquote{margin:.4em 0 .7em;padding:.4em 0;border-top:1.5px solid #111;border-bottom:1.5px solid #111;font:900 calc(var(--rw)*.04)/1.05 "Playfair Display",Georgia,serif;text-align:left;break-inside:avoid}
 .pags .num{position:absolute;bottom:2.6%;right:8%;font:500 calc(var(--rw)*.022)/1 Oswald,sans-serif;color:#777}
@@ -68,11 +74,6 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 .mail{position:absolute;left:31%;top:81.8%;width:38%;height:7.6%;transform:rotate(-3deg);border-radius:8px;outline-offset:4px}
 .booking{position:absolute;left:30%;top:90.3%;width:40%;height:3.6%;transform:rotate(-2deg);border-radius:8px;outline-offset:4px}
 .booking:focus-visible,.mail:focus-visible{outline:2px solid #fff}
-.pelota{position:absolute;left:81.5%;top:33.5%;width:15%;aspect-ratio:1;transform:translate(-50%,-50%) rotate(12deg);transition:transform .25s ease,filter .25s ease;outline-offset:6px;border-radius:50%}
-.pelota svg{display:block;width:100%;height:100%;overflow:visible}
-.pelota:focus-visible{transform:translate(-50%,-50%) rotate(12deg) scale(1.08);filter:brightness(1.06)}
-@media (hover:hover){.pelota:hover{transform:translate(-50%,-50%) rotate(12deg) scale(1.08);filter:brightness(1.06)}}
-.pelota:focus-visible{outline:2px solid #fff}
 .dj{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
   clip-path:polygon(42.1% 20.7%,48.4% 20.7%,51.2% 22.2%,52.0% 27.8%,57.3% 28.3%,63.8% 33.3%,75.7% 43.3%,76.8% 49.8%,72.1% 50.7%,69.7% 47.6%,63.8% 47.8%,64.8% 57.8%,75.7% 77.2%,80.0% 81.7%,65.8% 82.0%,55.9% 76.7%,48.4% 61.7%,39.7% 82.0%,11.5% 82.0%,11.5% 78.1%,20.3% 76.7%,28.2% 62.2%,31.2% 50.0%,37.1% 47.8%,28.2% 46.4%,23.3% 46.4%,20.3% 42.2%,22.3% 32.2%,31.2% 28.3%,38.1% 23.9%)}
 .dj:focus-visible{outline:none;background:rgba(255,255,255,.22)}
@@ -109,6 +110,82 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.win,.tocame{animation:none}}
 .tiza{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;will-change:transform}
 .tiza text{font:52px "Gloria Hallelujah",cursive}
+#sonido{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(15,14,12,.55);color:#fff;display:grid;place-items:center;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s,transform .2s}
+#sonido svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#sonido .on{display:none}#sonido[aria-pressed=true] .on{display:block}#sonido[aria-pressed=true] .off{display:none}
+#sonido:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (hover:hover){#sonido:hover{background:rgba(15,14,12,.8);transform:scale(1.06)}}
+#sonido[aria-pressed=false]::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid rgba(255,255,255,.6);animation:latido 2.4s ease-out infinite}
+@keyframes latido{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){#sonido::after{animation:none!important}}
+.tarjeta{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));z-index:45;width:min(420px,calc(100vw - 24px));transform:translate(-50%,16px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+  background:rgba(18,16,14,.92);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:18px 18px 16px;box-shadow:0 12px 40px rgba(0,0,0,.45);font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tarjeta.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.tarjeta .et{font:20px/1 "Gloria Hallelujah",cursive;color:#f2f0ea;margin-bottom:6px}
+.tarjeta .dir{display:block;font-size:17px;font-weight:600;overflow-wrap:anywhere;margin-bottom:14px;user-select:all}
+.tarjeta .acc{display:flex;gap:10px;flex-wrap:wrap}
+.tarjeta .acc>*{flex:1 1 140px;min-height:44px;display:grid;place-items:center;border-radius:12px;font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;border:0}
+.tarjeta .abrir{background:#ffd21f;color:#111}
+.tarjeta .copiar{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.tarjeta .x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;color:#fff;font-size:20px;cursor:pointer;border-radius:50%}
+.tarjeta :focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.tarjeta{transition:none}}
+.plats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plat{min-height:64px;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:700 16px/1 Tahoma,Verdana,"Segoe UI",sans-serif;border:2px solid;border-color:rgba(255,255,255,.6) rgba(0,0,0,.35) rgba(0,0,0,.35) rgba(255,255,255,.6);transition:transform .15s,filter .15s}
+.plat:active{border-color:rgba(0,0,0,.35) rgba(255,255,255,.6) rgba(255,255,255,.6) rgba(0,0,0,.35)}
+.plat svg{width:28px;height:28px;flex:none}
+.plat.sp{background:#1ED760;color:#000}
+.plat.sc{background:#ff5500;color:#fff}
+.plat:focus-visible{outline:2px dotted #2a0016;outline-offset:2px}
+@media (hover:hover){.plat:hover{transform:translateY(-2px);filter:brightness(1.07)}}
+@media (max-width:340px){.plats{grid-template-columns:1fr}}
+.win.nav{width:min(440px,92vw)}
+.caja{position:absolute;left:27%;top:12%;width:19%;aspect-ratio:520/463;transform:translate(-50%,-50%) rotate(9deg);cursor:pointer;transition:transform .25s ease,filter .25s ease;outline-offset:14px}
+.caja .sombra-c{position:absolute;inset:-36% -26%;filter:drop-shadow(calc(var(--cw)*-.03) calc(var(--cw)*.045) calc(var(--cw)*.035) rgba(0,0,0,.55))}
+.caja .sol{position:absolute;background:linear-gradient(var(--g,180deg),#9c7a4c,#c9a571 40%,#d4b07b);box-shadow:inset 0 0 0 1px rgba(80,55,25,.35)}
+.caja .s-t{left:26%;right:26%;top:0;height:36%;clip-path:polygon(0 100%,100% 100%,95% 4%,5% 0);--g:0deg}
+.caja .s-b{left:26%;right:26%;bottom:0;height:36%;clip-path:polygon(0 0,100% 0,94% 100%,4% 97%)}
+.caja .s-l{top:36%;bottom:36%;left:0;width:26%;clip-path:polygon(100% 0,100% 100%,3% 94%,0 6%);--g:270deg}
+.caja .s-r{top:36%;bottom:36%;right:0;width:26%;clip-path:polygon(0 0,0 100%,97% 96%,100% 3%);--g:90deg}
+.caja .cuerpo-c{position:absolute;inset:0;background:#b18c58;padding:3.5%;box-shadow:inset 0 0 0 1px rgba(70,45,15,.5)}
+.caja .cuerpo-c img{display:block;width:100%;height:100%;object-fit:cover;box-shadow:inset 0 0 calc(var(--cw)*.06) rgba(0,0,0,.6)}
+.caja .cuerpo-c::after{content:"";position:absolute;inset:3.5%;box-shadow:inset 0 0 calc(var(--cw)*.05) rgba(40,25,5,.55);pointer-events:none}
+.caja .cartel{position:absolute;left:-22%;bottom:-24%;transform:rotate(-14deg);background:#f3eee2;color:#111;font:calc(var(--cw)*.13)/1 "Permanent Marker",cursive;padding:.18em .35em .1em;box-shadow:0 2px 4px rgba(0,0,0,.4);white-space:nowrap}
+.caja .cartel::before{content:"";position:absolute;left:30%;top:-.28em;width:40%;height:.45em;background:rgba(235,225,190,.75);transform:rotate(4deg);box-shadow:0 0 1px rgba(0,0,0,.2)}
+.caja:focus-visible{transform:translate(-50%,-50%) rotate(9deg) scale(1.06);filter:brightness(1.06);outline:2px solid #fff}
+@media (hover:hover){.caja:hover{transform:translate(-50%,-50%) rotate(9deg) scale(1.06);filter:brightness(1.06)}}
+.win.tienda{width:min(800px,94vw);max-height:calc(100dvh - 16px);display:flex;flex-direction:column}
+.win.tienda .pag{overflow:auto;padding:0}
+.prod{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;padding:18px}
+@media (max-width:640px){.prod{grid-template-columns:minmax(0,1fr);gap:14px;padding:12px}}
+.galeria .principal{position:relative;aspect-ratio:1;background:#111;overflow:hidden;border:2px solid;border-color:#8a1d55 #fff #fff #8a1d55}
+.galeria .principal img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15)}
+.galeria .agotado{position:absolute;top:18px;right:-46px;transform:rotate(35deg);background:#c4006a;color:#fff;font:700 15px/1 Tahoma,Verdana,sans-serif;letter-spacing:.12em;padding:8px 56px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.galeria .minis{display:flex;gap:8px;margin-top:8px}
+.galeria .minis button{width:72px;height:72px;padding:0;border:2px solid transparent;background:#111;cursor:pointer;opacity:.6}
+.galeria .minis button[aria-pressed=true]{border-color:#c4006a;opacity:1}
+.galeria .minis img{width:100%;height:100%;object-fit:cover;display:block}
+.info .marca{font:12px/1 Tahoma,Verdana,sans-serif;letter-spacing:.18em;color:#8a1d55;text-transform:uppercase}
+.info h2{font:700 clamp(24px,4vw,32px)/1.05 Oswald,sans-serif;letter-spacing:.02em;margin:6px 0 10px;color:#2a0016}
+.info .estado{display:inline-block;background:#2a0016;color:#ffe3f0;font:700 12px/1 Tahoma,Verdana,sans-serif;letter-spacing:.14em;padding:6px 10px;margin-bottom:12px}
+.info .desc{color:#5a2440;margin:0 0 16px}
+.info .et-t{display:flex;justify-content:space-between;font:700 13px/1 Tahoma,Verdana,sans-serif;margin-bottom:8px}
+.info .et-t span{font-weight:400;color:#8a1d55}
+.tallas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.tallas button{position:relative;min-height:44px;font:700 14px/1 Tahoma,Verdana,sans-serif;color:#7a5a6a;background:#fff;border:2px solid #d9a3bb;cursor:pointer;overflow:hidden}
+.tallas button::after{content:"";position:absolute;left:-10%;right:-10%;top:50%;border-top:1.5px solid #d9a3bb;transform:rotate(-24deg)}
+.tallas button[aria-pressed=true]{border-color:#2a0016;color:#2a0016}
+.comprar{width:100%;min-height:52px;font:700 17px/1 Oswald,sans-serif;letter-spacing:.16em;color:#fff;background:#8f7a85;border:2px solid;border-color:#b9a6b0 #5d4a55 #5d4a55 #b9a6b0;cursor:not-allowed}
+.info .aviso{font-size:13px;color:#8a1d55;margin:8px 0 14px;min-height:1.35em}
+.info ul{margin:0;padding-left:18px;color:#5a2440;font-size:13px}
+
+.win .url{display:flex;align-items:center;gap:6px;margin:6px 8px 0;padding:5px 8px;background:#fff;border:2px solid;border-color:#8a1d55 #fff #fff #8a1d55;font:13px/1.2 Tahoma,Verdana,sans-serif;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win .url b{color:#1a7f37;font-weight:400}
+.win .pag{padding:18px 18px 20px}
+.win .pag h3{font:22px/1 "Gloria Hallelujah",cursive;color:#c4006a;margin:0 0 4px}
+.win .pag p{margin:0 0 14px;color:#5a2440}
+.win.max .pag{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.win.max .plats{width:min(560px,100%)}
 #cielo{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .nube,.avion{position:absolute;top:0;left:0;will-change:transform}
 .avion svg{display:block;width:100%;height:100%;fill:#0b0c10}
@@ -120,9 +197,7 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
 .sangra #escena{position:absolute}
 .sangra #cielo{position:absolute;inset:auto;height:var(--total)}
 .sangra #ancla{display:block;position:absolute;top:var(--barra);height:1px;width:1px;scroll-snap-align:start}
-.sangra .espejo{display:block;position:absolute;left:0;width:100%;height:100%;background:url(/landing/fondo.webp) 0 0/100% 100%;transform:scaleY(-1);pointer-events:none}
-.espejo.arriba{bottom:calc(100% - 1px)}
-.espejo.abajo{top:calc(100% - 1px)}
+.sangra .espejo{display:block;position:absolute;width:100%;height:100%;background:url(/landing/fondo-2.webp) 0 0/100% 100%;pointer-events:none}
 </style>
 </head>
 <body>
@@ -136,20 +211,68 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     <div class="bots"><button type="button" class="cop">Copiar email</button><button type="button" class="ok">Aceptar</button></div>
   </div>
 </template>
+<template id="ventana-musica">
+  <div class="win nav" role="dialog" aria-label="Mi música">
+    <div class="barra"><span>mi música — Navegador</span><button type="button" class="min" aria-label="Minimizar">_</button><button type="button" class="amp" aria-label="Ampliar">□</button><button type="button" class="cer" aria-label="Cerrar">✕</button></div>
+    <div class="url" aria-hidden="true"><b>🔒</b> https://skinyz.com/mi-musica</div>
+    <div class="pag">
+      <h3>mi música</h3>
+      <p>elige plataforma:</p>
+      <div class="plats">
+        <a class="plat sp" href="https://open.spotify.com/artist/6jcPqkBKfky0zK1hkLArlJ?si=2zYkZz45TOaAPu-FG2RDiA&amp;utm_source=copy-link" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><g fill="none" stroke="#1ED760" stroke-linecap="round"><path d="M8 12.2c5.4-1.7 11.6-1.2 16.4 1.4" stroke-width="2.6"/><path d="M9 16.6c4.5-1.3 9.6-.9 13.6 1.2" stroke-width="2.2"/><path d="M10 20.7c3.6-1 7.6-.7 10.8 1" stroke-width="1.8"/></g></svg>
+          Spotify
+        </a>
+        <a class="plat sc" href="https://on.soundcloud.com/HzXBM26jumubvnYvjt" target="_blank" rel="noopener">
+          <svg viewBox="0 0 60 30" aria-hidden="true" fill="#fff"><rect x="0" y="18" width="2.4" height="10" rx="1.2"/><rect x="4.5" y="14" width="2.4" height="14" rx="1.2"/><rect x="9" y="16" width="2.4" height="12" rx="1.2"/><rect x="13.5" y="10" width="2.4" height="18" rx="1.2"/><rect x="18" y="8" width="2.4" height="20" rx="1.2"/><rect x="22.5" y="5" width="2.4" height="23" rx="1.2"/><path d="M27.5 28V7C27.5 5.5 30 4 35 4C41 4 45.5 8.5 46.3 13.6C47.5 12.6 49.3 12 51.1 12C55.7 12 59.5 15.6 59.5 19.9C59.5 24.2 55.9 28 51.5 28Z"/></svg>
+          SoundCloud
+        </a>
+      </div>
+    </div>
+  </div>
+</template>
+<template id="ventana-merch">
+  <div class="win nav tienda" role="dialog" aria-label="SKINYZ CREW TEE">
+    <div class="barra"><span>SKINYZ CREW TEE — Navegador</span><button type="button" class="min" aria-label="Minimizar">_</button><button type="button" class="amp" aria-label="Ampliar">□</button><button type="button" class="cer" aria-label="Cerrar">✕</button></div>
+    <div class="url" aria-hidden="true"><b>🔒</b> https://skinyz.com/merch/skinyz-crew-tee</div>
+    <div class="pag">
+      <div class="prod">
+        <div class="galeria">
+          <div class="principal"><img src="/landing/tee-espalda.webp" alt="SKINYZ CREW TEE, espalda con la cara estampada en lila"><div class="agotado">SOLD OUT</div></div>
+          <div class="minis">
+            <button type="button" aria-pressed="true" aria-label="Ver espalda" data-src="/landing/tee-espalda.webp" data-alt="SKINYZ CREW TEE, espalda con la cara estampada en lila"><img src="/landing/tee-espalda.webp" alt=""></button>
+            <button type="button" aria-pressed="false" aria-label="Ver frente" data-src="/landing/tee-frente.webp" data-alt="SKINYZ CREW TEE, frente con el logo Skinyz Crew en lila"><img src="/landing/tee-frente.webp" alt=""></button>
+          </div>
+        </div>
+        <div class="info">
+          <div class="marca">Skinyz · merch oficial</div>
+          <h2>SKINYZ CREW TEE</h2>
+          <div class="estado">SOLD OUT</div>
+          <p class="desc">Camiseta negra con el logo Skinyz Crew en lila delante y la cara estampada en la espalda.</p>
+          <div class="et-t">Talla <span class="sel">elige una</span></div>
+          <div class="tallas" role="group" aria-label="Talla">
+            <button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button>
+          </div>
+          <button class="comprar" type="button" aria-disabled="true">SOLD OUT</button>
+          <p class="aviso" aria-live="polite"></p>
+          <ul><li>100% algodón</li><li>Estampado lila delante y detrás</li><li>Corte unisex</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
 <dialog id="juego" class="win arriba" aria-label="Isi Run">
   <div class="barra"><span>isi_run.exe</span><button type="button" class="cer" aria-label="Cerrar">✕</button></div>
   <canvas tabindex="0" autofocus aria-label="Isi Run: el dinosaurio con la cara de Skinyz salta cactus. Pulsa espacio o toca para jugar."></canvas>
 </dialog>
 <div id="ancla" aria-hidden="true"></div>
 <div id="escena">
-  <div class="espejo arriba" aria-hidden="true"></div>
-  <div class="espejo abajo" aria-hidden="true"></div>
-  <img src="/landing/fondo.webp" width="1449" height="2576" fetchpriority="high" alt="Skinyz con chaqueta amarilla tumbado sobre el cemento junto a una bicicleta">
+  <img src="/landing/fondo-2.webp" width="1449" height="2576" fetchpriority="high" alt="Skinyz con chaqueta amarilla tumbado sobre el cemento">
   <button class="dj" type="button" aria-haspopup="dialog" aria-label="Jugar a Isi Run"></button>
   <a class="movil" href="https://www.instagram.com/skinyz?gwpx=MXA5dWpqN29tOGwwMw==" target="_blank" rel="noopener" aria-label="Instagram de Skinyz">
     <img src="/landing/instagram.webp" alt="" decoding="async">
   </a>
-  <a class="ipod" href="https://open.spotify.com/artist/6jcPqkBKfky0zK1hkLArlJ?si=2zYkZz45TOaAPu-FG2RDiA&amp;utm_source=copy-link" target="_blank" rel="noopener" aria-label="Skinyz en Spotify">
+  <div class="ipod" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Mi música: elegir Spotify o SoundCloud">
     <svg viewBox="0 0 300 260" aria-hidden="true">
       <defs>
         <linearGradient id="ip-cromo" x1="0" y1="0" x2="1" y2="1">
@@ -259,6 +382,62 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
       <!-- brillo del frontal -->
       <rect x="170.5" y="60.5" width="99" height="169" rx="13" fill="url(#ip-brillo)"/>
     </svg>
+  </div>
+  <div class="caja" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Merch: SKINYZ CREW TEE">
+    <div class="sombra-c" aria-hidden="true"><div class="sol s-t"></div><div class="sol s-b"></div><div class="sol s-l"></div><div class="sol s-r"></div></div>
+    <div class="cuerpo-c"><img src="/landing/caja.webp" alt="" decoding="async"></div>
+    <div class="cartel" aria-hidden="true">MERCH</div>
+  </div>
+  <a class="tv" href="https://youtu.be/CcDv6O5_M7M?is=VoaB5i8wn69_UqUT" target="_blank" rel="noopener" aria-label="Ver el videoclip en YouTube">
+    <svg class="cuerpo-tv" viewBox="0 0 300 230" aria-hidden="true">
+      <defs>
+        <linearGradient id="tv-plast" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4845"/><stop offset=".5" stop-color="#2f2e2c"/><stop offset="1" stop-color="#1e1d1c"/></linearGradient>
+        <linearGradient id="tv-bisel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0c0c"/><stop offset="1" stop-color="#1d1d1d"/></linearGradient>
+        <radialGradient id="tv-perilla" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#6a6865"/><stop offset=".6" stop-color="#2a2928"/><stop offset="1" stop-color="#111"/></radialGradient>
+      </defs>
+      <rect x="0" y="0" width="300" height="230" rx="18" fill="url(#tv-plast)"/>
+      <rect x="1.5" y="1.5" width="297" height="227" rx="17" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+      <path d="M262 4L278 18L270 30L284 34" fill="none" stroke="rgba(0,0,0,.6)" stroke-width="1.2"/>
+      <rect x="14" y="14" width="206" height="202" rx="18" fill="url(#tv-bisel)"/>
+      <rect x="14.5" y="14.5" width="205" height="201" rx="17.5" fill="none" stroke="rgba(255,255,255,.08)"/>
+      <g stroke="#0d0d0d" stroke-width="3.2" stroke-linecap="round">
+        <path d="M236 34H280M236 42H280M236 50H280M236 58H280M236 66H280M236 74H280M236 82H280M236 90H280M236 98H280M236 106H280"/>
+      </g>
+      <g stroke="rgba(255,255,255,.1)" stroke-width="1" stroke-linecap="round">
+        <path d="M236 36H280M236 44H280M236 52H280M236 60H280M236 68H280M236 76H280M236 84H280M236 92H280M236 100H280M236 108H280"/>
+      </g>
+      <text x="258" y="24" text-anchor="middle" fill="#b9b4aa" style="font:700 9px/1 Tahoma,Verdana,sans-serif;letter-spacing:.2em">SKZ</text>
+      <circle cx="258" cy="146" r="17" fill="url(#tv-perilla)" stroke="#0a0a0a" stroke-width="1.5"/>
+      <path d="M258 131V141" stroke="#c9c4ba" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="258" cy="190" r="11" fill="url(#tv-perilla)" stroke="#0a0a0a" stroke-width="1.5"/>
+      <path d="M258 181L263 186" stroke="#c9c4ba" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="240" cy="214" r="2.6" fill="#ff2a2a"/><circle cx="240" cy="214" r="5" fill="#ff2a2a" opacity=".25"/>
+    </svg>
+    <canvas width="120" height="90" aria-hidden="true"></canvas>
+    <svg viewBox="0 0 300 230" aria-hidden="true">
+      <defs>
+        <clipPath id="tv-pant"><rect x="24" y="24" width="186" height="182" rx="26"/></clipPath>
+        <radialGradient id="tv-vin" cx=".5" cy=".5" r=".65"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+        <radialGradient id="tv-luz" cx=".25" cy=".2" r=".55"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g clip-path="url(#tv-pant)">
+        <rect x="24" y="24" width="186" height="182" fill="url(#tv-vin)"/>
+        <text x="36" y="44" fill="#7CFF6B" opacity=".85" style="font:700 12px/1 'Courier New',monospace">CH 03</text>
+        <text x="196" y="196" text-anchor="end" fill="#fff" opacity=".8" style="font:700 11px/1 'Courier New',monospace">▶ PLAY</text>
+        <g fill="none" stroke="rgba(0,0,0,.55)" stroke-width="2.6" stroke-linejoin="round" transform="translate(1 1.4)">
+          <path d="M138 92L118 70L96 61L70 38L44 30M138 92L112 98L84 92L58 112L30 118M138 92L130 122L118 150L122 180L104 206M138 92L162 120L176 152L200 170M138 92L168 82L192 60L210 50M138 92L146 62L140 40L152 24M138 92L160 104L196 112L212 128"/>
+        </g>
+        <g fill="none" stroke="rgba(255,255,255,.85)" stroke-width="1.1" stroke-linejoin="round">
+          <path d="M138 92L118 70L96 61L70 38L44 30M138 92L112 98L84 92L58 112L30 118M138 92L130 122L118 150L122 180L104 206M138 92L162 120L176 152L200 170M138 92L168 82L192 60L210 50M138 92L146 62L140 40L152 24M138 92L160 104L196 112L212 128"/>
+          <path d="M124 80L132 73L146 75L153 86L150 100L140 107L128 104L121 94Z" stroke-width=".9"/>
+          <path d="M104 64L121 57M99 95L104 112L116 122M161 113L169 98M156 69L171 76M86 50L111 45M170 139L187 132M74 92L80 76M128 136L146 140M184 92L190 106M92 132L110 132" stroke-width=".8" opacity=".85"/>
+        </g>
+        <path d="M133 86L140 81L147 88L144 97L136 99L130 93Z" fill="#050505" stroke="rgba(255,255,255,.7)" stroke-width=".8"/>
+        <path d="M123 81L131 75L134 86L126 92Z" fill="rgba(255,255,255,.14)"/>
+        <path d="M146 96L152 101L141 106Z" fill="rgba(255,255,255,.18)"/>
+        <rect x="24" y="24" width="186" height="182" fill="url(#tv-luz)"/>
+      </g>
+    </svg>
   </a>
   <div class="revista" role="button" tabindex="0" aria-label="Press kit">
     <div class="pags">
@@ -287,29 +466,6 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
       <div class="sub">ARTISTA · SPAIN</div>
     </div>
   </div>
-  <a class="pelota" href="https://on.soundcloud.com/HzXBM26jumubvnYvjt" target="_blank" rel="noopener" aria-label="Skinyz en SoundCloud">
-    <svg viewBox="0 0 200 200" aria-hidden="true">
-      <defs>
-        <clipPath id="pb-c"><circle cx="100" cy="100" r="92"/></clipPath>
-        <radialGradient id="pb-luz" cx=".36" cy=".3" r=".8">
-          <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/>
-          <stop offset=".75" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".42"/>
-        </radialGradient>
-      </defs>
-      <filter id="pb-bl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
-      <ellipse cx="78" cy="124" rx="88" ry="82" fill="#000" opacity=".8" filter="url(#pb-bl)"/>
-      <g clip-path="url(#pb-c)">
-        <path d="M84 78Q92.1 43.2 76.2 11.1A92 92 0 0 1 165.1 34.9Q132.3 71.1 84 78Z" fill="#ff5500"/><path d="M84 78Q132.3 71.1 165.1 34.9A92 92 0 0 1 188.9 123.8Q128.2 119.8 84 78Z" fill="#fbf8f3"/><path d="M84 78Q128.2 119.8 188.9 123.8A92 92 0 0 1 123.8 188.9Q83.9 140.6 84 78Z" fill="#ff5500"/><path d="M84 78Q83.9 140.6 123.8 188.9A92 92 0 0 1 34.9 165.1Q43.8 112.7 84 78Z" fill="#fbf8f3"/><path d="M84 78Q43.8 112.7 34.9 165.1A92 92 0 0 1 11.1 76.2Q47.9 64.0 84 78Z" fill="#ff5500"/><path d="M84 78Q47.9 64.0 11.1 76.2A92 92 0 0 1 76.2 11.1Q92.1 43.2 84 78Z" fill="#fbf8f3"/>
-        <g transform="translate(146 92) rotate(-12) scale(.9) translate(-30 -14)" fill="#ff5500">
-<rect x="0" y="16" width="2.2" height="10" rx="1"/><rect x="4" y="12" width="2.2" height="14" rx="1"/><rect x="8" y="14" width="2.2" height="12" rx="1"/><rect x="12" y="9" width="2.2" height="17" rx="1"/><rect x="16" y="7" width="2.2" height="19" rx="1"/><rect x="20" y="4" width="2.2" height="22" rx="1"/><rect x="24" y="5" width="2.2" height="21" rx="1"/>
-<path d="M28 26V6C28 4.5 30.5 3 35.5 3C41.5 3 46 7.5 46.8 12.6C48 11.6 49.8 11 51.6 11C56.2 11 60 14.6 60 18.7C60 22.8 56.4 26 52 26Z"/></g>
-        <ellipse cx="84" cy="78" rx="9" ry="8.5" fill="#fbf8f3" stroke="#e4ddd2" stroke-width="1"/>
-        <ellipse cx="84" cy="78" rx="4" ry="3.6" fill="#ff5500"/>
-        <circle cx="100" cy="100" r="92" fill="url(#pb-luz)"/>
-        <ellipse cx="66" cy="52" rx="20" ry="11" transform="rotate(-35 66 52)" fill="#fff" opacity=".45"/>
-      </g>
-    </svg>
-  </a>
   <svg class="tiza" viewBox="0 0 1449 2576" aria-hidden="true">
     <filter id="tz" x="-10%" y="-30%" width="120%" height="160%">
       <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="n"/>
@@ -317,21 +473,27 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
       <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.75" result="m"/>
       <feComposite in="d" in2="m" operator="in"/>
     </filter>
+    <filter id="tz-sombra" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+    <g filter="url(#tz-sombra)" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".7">
+      <text x="262" y="1598" text-anchor="middle" fill="#000" stroke="#000" stroke-width="10" style="font-size:44px" transform="rotate(7 262 1585)">mi música</text>
+      <path d="M318 1536C334 1494 330 1452 305 1428"/>
+      <path d="M331 1423L305 1428L316 1452"/>
+    </g>
     <g filter="url(#tz)" fill="none" stroke="#f2f0ea" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
       <text x="1135" y="1568" text-anchor="middle" fill="#f2f0ea" stroke="none" transform="rotate(-7 1135 1555)">instagram</text>
       <path d="M1052 1508C1045 1468 1078 1432 1120 1414"/>
       <path d="M1092 1406L1120 1414L1103 1437"/>
-      <g class="tocame">
+      <text x="262" y="1598" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:44px" transform="rotate(7 262 1585)">mi música</text>
+      <path d="M318 1536C334 1494 330 1452 305 1428"/>
+      <path d="M331 1423L305 1428L316 1452"/>
+      <g class="tocame" transform="translate(-30 -85)">
         <text x="968" y="690" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:44px" transform="rotate(-6 968 680)">tócame</text>
         <path d="M876 668C840 650 812 640 780 640"/>
         <path d="M800 624L780 640L802 656"/>
       </g>
-      <text x="292" y="1596" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:48px" transform="rotate(7 292 1585)">spotify</text>
-      <path d="M335 1534C350 1494 336 1452 305 1428"/>
-      <path d="M331 1423L305 1428L316 1452"/>
-      <text x="330" y="672" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:44px" transform="rotate(-5 330 660)">press kit</text>
-      <path d="M300 628C285 592 290 556 318 528"/>
-      <path d="M293 534L318 528L311 553"/>
+      <text x="1120" y="688" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:42px" transform="rotate(-5 1120 676)">press kit</text>
+      <path d="M1222 660C1256 668 1268 700 1250 738"/>
+      <path d="M1236 716L1250 738L1268 718"/>
       <g transform="translate(0 -30) rotate(-3 724 2230)">
         <path d="M478 2150L568 2146L572 2206L481 2209Z"/>
         <path d="M480 2153L525 2183L569 2149"/>
@@ -346,9 +508,21 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     </g>
   </svg>
   <a class="mail" href="mailto:david@skinyz.com" aria-label="Management: david@skinyz.com"></a>
-  <a class="booking" href="/booking" aria-label="Booking: formulario de contratación"></a>
+  <a class="booking" href="mailto:daniel.alquezar@polaragency.net" aria-label="Booking: Polar, daniel.alquezar@polaragency.net"></a>
   <div id="cielo" aria-hidden="true"></div>
 </div>
+
+<div id="contacto" class="tarjeta" role="dialog" aria-labelledby="contacto-et" hidden>
+  <button class="x" type="button" aria-label="Cerrar">✕</button>
+  <div class="et" id="contacto-et"></div>
+  <span class="dir"></span>
+  <div class="acc"><a class="abrir" href="#" target="_blank" rel="noopener">Escribir email</a><button class="copiar" type="button">Copiar</button></div>
+</div>
+
+<button id="sonido" type="button" aria-pressed="false" aria-label="Activar sonido de ciudad">
+  <svg class="off" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+  <svg class="on" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+</button>
 
 <template id="avion">
 <svg viewBox="-10 -10 120 120">
@@ -440,22 +614,233 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     const perp = azar(-.3, .3) * Math.min(W, H);
     const mx = W / 2 - s / 2 - dy * perp, my = H / 2 - s / 2 + dx * perp;
     const rot = ang * 180 / Math.PI;
+    const dur = azar(9000, 12000);
     const a = el.animate([
       { transform: `translate(${mx - dx * D / 2}px,${my - dy * D / 2}px) rotate(${rot}deg)` },
       { transform: `translate(${mx + dx * D / 2}px,${my + dy * D / 2}px) rotate(${rot}deg)` }
-    ], { duration: azar(9000, 12000), easing: 'linear' });
+    ], { duration: dur, easing: 'linear' });
+    sonido.avion(dur, dx);
     a.onfinish = () => {
       el.remove();
       setTimeout(avion, azar(12000, 24000));
     };
   }
 
+
+  // ===== Sonido de ciudad, generado en el navegador (sin archivos) =====
+  const sonido = (() => {
+    let ctx = null, master = null, eco = null, ruido = null, activo = false, timers = [];
+    const boton = document.getElementById('sonido');
+
+    function crearRuido(seg = 3) {
+      const b = ctx.createBuffer(2, ctx.sampleRate * seg, ctx.sampleRate);
+      for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+      return b;
+    }
+    function fuente() { const n = ctx.createBufferSource(); n.buffer = ruido; n.loop = true; n.loopStart = Math.random(); return n; }
+    function panner(v = 0) { const p = ctx.createStereoPanner(); p.pan.value = v; return p; }
+    function cadena(...nodos) { for (let i = 0; i < nodos.length - 1; i++) nodos[i].connect(nodos[i + 1]); return nodos[nodos.length - 1]; }
+    function filtro(tipo, f, q = .7) { const x = ctx.createBiquadFilter(); x.type = tipo; x.frequency.value = f; x.Q.value = q; return x; }
+    function vol(v) { const g = ctx.createGain(); g.gain.value = v; return g; }
+
+    function iniciar() {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      ruido = crearRuido();
+      const comp = ctx.createDynamicsCompressor();
+      master = vol(0); cadena(master, comp, ctx.destination);
+
+      // Eco de calle (rebote entre edificios) para lo que suena lejos
+      const d = ctx.createDelay(1); d.delayTime.value = .23;
+      const fb = vol(.35), lp = filtro('lowpass', 1800);
+      eco = vol(1); cadena(eco, d, lp, fb, d); cadena(lp, vol(.5), master);
+
+      // Fondo: rumor grave del tráfico que sube y baja
+      const r1 = fuente(), g1 = vol(.32);
+      cadena(r1, filtro('lowpass', 260), filtro('lowpass', 420), g1, master);
+      const lfo = ctx.createOscillator(), lg = vol(.12); lfo.frequency.value = .05; cadena(lfo, lg, g1.gain); lfo.start();
+      r1.start();
+      // Fondo: siseo lejano de la ciudad
+      const r2 = fuente(); cadena(r2, filtro('bandpass', 1400, .4), vol(.025), master); r2.start();
+
+      programar(coche, 2500, 4000, 9000);
+      programar(claxon, 9000, 18000, 40000);
+      programar(sirena, 6000, 35000, 70000);
+      programar(pajaro, 4000, 7000, 16000);
+    }
+
+    function programar(fn, primero, min, max) {
+      const t = setTimeout(function bucle() {
+        if (activo && !document.hidden) fn();
+        timers.push(setTimeout(bucle, azar(min, max)));
+      }, primero);
+      timers.push(t);
+    }
+
+    // Coche pasando de un lado a otro
+    function coche() {
+      const t = ctx.currentTime, dur = azar(3, 5.5), dir = Math.random() < .5 ? 1 : -1, lejos = Math.random() < .5;
+      const n = fuente(), bp = filtro('bandpass', 380, .9), lp = filtro('lowpass', lejos ? 700 : 1400), g = vol(0), p = panner(-dir);
+      cadena(n, bp, lp, g, p, lejos ? eco : master);
+      if (lejos) p.connect(master);
+      const pico = lejos ? .12 : .3;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(pico, t + dur * .5);
+      g.gain.linearRampToValueAtTime(0, t + dur);
+      bp.frequency.setValueAtTime(300, t);
+      bp.frequency.linearRampToValueAtTime(620, t + dur * .48);   // efecto Doppler
+      bp.frequency.linearRampToValueAtTime(260, t + dur);
+      p.pan.setValueAtTime(-dir * .9, t); p.pan.linearRampToValueAtTime(dir * .9, t + dur);
+      // zumbido del motor
+      const o = ctx.createOscillator(), og = vol(0); o.type = 'sawtooth';
+      o.frequency.setValueAtTime(azar(55, 80), t); o.frequency.linearRampToValueAtTime(azar(85, 110), t + dur * .48); o.frequency.linearRampToValueAtTime(azar(45, 65), t + dur);
+      cadena(o, filtro('lowpass', 300), og, p);
+      og.gain.setValueAtTime(0, t); og.gain.linearRampToValueAtTime(pico * .25, t + dur * .5); og.gain.linearRampToValueAtTime(0, t + dur);
+      n.start(t); n.stop(t + dur + .1); o.start(t); o.stop(t + dur + .1);
+    }
+
+    // Claxon lejano (uno o dos toques)
+    function claxon() {
+      const t0 = ctx.currentTime, p = panner(azar(-.8, .8)), toques = Math.random() < .5 ? 1 : 2;
+      const lp = filtro('lowpass', 2200);
+      cadena(lp, vol(.1), p); p.connect(master); p.connect(eco);
+      const f = azar(380, 470);
+      for (let k = 0; k < toques; k++) {
+        const t = t0 + k * .32, largo = toques === 1 ? azar(.35, .7) : .2;
+        [f, f * 1.26].forEach(fr => {
+          const o = ctx.createOscillator(), g = vol(0); o.type = 'square'; o.frequency.value = fr;
+          cadena(o, g, lp);
+          g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.5, t + .02); g.gain.setValueAtTime(.5, t + largo); g.gain.linearRampToValueAtTime(0, t + largo + .05);
+          o.start(t); o.stop(t + largo + .1);
+        });
+      }
+    }
+
+    // Sirena que se acerca y se aleja
+    function sirena() {
+      const t = ctx.currentTime, dur = azar(12, 18), tipo = Math.random() < .6 ? 'wail' : 'yelp';
+      const o = ctx.createOscillator(), o2 = ctx.createOscillator(), g = vol(0), p = panner(azar(-1, 1));
+      o.type = 'triangle'; o2.type = 'sine';
+      const base = tipo === 'wail' ? 950 : 1100, prof = tipo === 'wail' ? 380 : 300, vel = tipo === 'wail' ? .23 : 3.2;
+      o.frequency.value = base; o2.frequency.value = base * 2;
+      const lfo = ctx.createOscillator(), lg = vol(prof); lfo.type = tipo === 'wail' ? 'sine' : 'triangle'; lfo.frequency.value = vel;
+      cadena(lfo, lg); lg.connect(o.frequency); const lg2 = vol(prof * 2); lfo.connect(lg2); lg2.connect(o2.frequency);
+      const lp = filtro('lowpass', 1500);
+      o.connect(lp); cadena(o2, vol(.25), lp); cadena(lp, g, p); p.connect(master); p.connect(eco);
+      const pico = azar(.055, .085);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(pico, t + dur * .45); g.gain.linearRampToValueAtTime(pico * .8, t + dur * .6); g.gain.linearRampToValueAtTime(0, t + dur);
+      lp.frequency.setValueAtTime(900, t); lp.frequency.linearRampToValueAtTime(2200, t + dur * .45); lp.frequency.linearRampToValueAtTime(700, t + dur);
+      o.detune.setValueAtTime(60, t); o.detune.linearRampToValueAtTime(-80, t + dur);   // Doppler suave
+      p.pan.linearRampToValueAtTime(azar(-1, 1), t + dur);
+      [o, o2, lfo].forEach(x => { x.start(t); x.stop(t + dur + .1); });
+    }
+
+    // Pájaro / gorrión lejano
+    function pajaro() {
+      const t0 = ctx.currentTime, p = panner(azar(-1, 1)), n = 2 + Math.floor(Math.random() * 4);
+      p.connect(master);
+      for (let k = 0; k < n; k++) {
+        const t = t0 + k * azar(.12, .2), o = ctx.createOscillator(), g = vol(0), f = azar(3200, 4800);
+        o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * azar(.6, 1.3), t + .08);
+        cadena(o, g, p);
+        g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.022, t + .01); g.gain.linearRampToValueAtTime(0, t + .09);
+        o.start(t); o.stop(t + .12);
+      }
+    }
+
+    // Avión: sincronizado con la sombra (dur en ms, dx = dirección horizontal)
+    function avion(durMs, dx) {
+      if (!activo || !ctx) return;
+      const t = ctx.currentTime, dur = durMs / 1000 + 4, p = panner(-dx);
+      p.connect(master);
+      const n = fuente(), lp = filtro('lowpass', 150), g = vol(0);
+      cadena(n, lp, filtro('lowpass', 600), g, p);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.55, t + dur * .5); g.gain.linearRampToValueAtTime(0, t + dur);
+      lp.frequency.setValueAtTime(140, t); lp.frequency.linearRampToValueAtTime(700, t + dur * .5); lp.frequency.linearRampToValueAtTime(110, t + dur);
+      // silbido de las turbinas
+      const o = ctx.createOscillator(), og = vol(0); o.type = 'sawtooth';
+      o.frequency.setValueAtTime(1900, t); o.frequency.linearRampToValueAtTime(1700, t + dur * .5); o.frequency.linearRampToValueAtTime(1350, t + dur);
+      cadena(o, filtro('bandpass', 1800, 6), og, p);
+      og.gain.setValueAtTime(0, t); og.gain.linearRampToValueAtTime(.025, t + dur * .5); og.gain.linearRampToValueAtTime(0, t + dur);
+      p.pan.setValueAtTime(-dx * .9, t); p.pan.linearRampToValueAtTime(dx * .9, t + dur);
+      n.start(t); n.stop(t + dur + .1); o.start(t); o.stop(t + dur + .1);
+    }
+
+    function encender() {
+      if (!ctx) iniciar();
+      ctx.resume();
+      activo = true;
+      master.gain.cancelScheduledValues(ctx.currentTime);
+      master.gain.setTargetAtTime(.9, ctx.currentTime, .6);
+    }
+    function apagar() {
+      activo = false;
+      if (!ctx) return;
+      master.gain.cancelScheduledValues(ctx.currentTime);
+      master.gain.setTargetAtTime(0, ctx.currentTime, .25);
+      setTimeout(() => { if (!activo) ctx.suspend(); }, 1200);
+    }
+    boton.addEventListener('click', () => {
+      try {
+        const on = boton.getAttribute('aria-pressed') !== 'true';
+        on ? encender() : apagar();
+        boton.setAttribute('aria-pressed', on);
+        boton.setAttribute('aria-label', on ? 'Silenciar sonido de ciudad' : 'Activar sonido de ciudad');
+      } catch (e) { boton.hidden = true; }
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (!ctx || !activo) return;
+      document.hidden ? ctx.suspend() : ctx.resume();
+    });
+    return { avion };
+  })();
+
+  // Tarjetas: contacto (management / booking) y selector de música
+  let tAbierta = null, tOrigen = null;
+  function abrirTarjeta(t, origen, foco) {
+    if (tAbierta && tAbierta !== t) cerrarTarjeta(false);
+    clearTimeout(t._timer);
+    tAbierta = t; tOrigen = origen;
+    t.hidden = false;
+    requestAnimationFrame(() => t.classList.add('on'));
+    foco?.focus({ preventScroll: true });
+  }
+  function cerrarTarjeta(devolverFoco = true) {
+    const t = tAbierta; if (!t) return;
+    t.classList.remove('on');
+    t._timer = setTimeout(() => t.hidden = true, 250);
+    tAbierta = null;
+    if (devolverFoco) tOrigen?.focus({ preventScroll: true });
+  }
+  document.querySelectorAll('.tarjeta .x').forEach(x => x.addEventListener('click', () => cerrarTarjeta()));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && tAbierta) cerrarTarjeta(); });
+  document.getElementById('escena').addEventListener('pointerdown', e => {
+    if (tAbierta && !e.target.closest('.mail,.booking')) cerrarTarjeta(false);
+  });
+
+  // Contacto: así funciona aunque el navegador o el visor bloqueen los enlaces mailto
+  const contacto = document.getElementById('contacto');
+  const cEt = contacto.querySelector('.et'), cDir = contacto.querySelector('.dir');
+  const cAbrir = contacto.querySelector('.abrir'), cCopiar = contacto.querySelector('.copiar');
+  document.querySelectorAll('.mail,.booking').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const email = a.getAttribute('href').replace('mailto:', '');
+    cEt.textContent = a.classList.contains('mail') ? 'management:' : 'booking · polar:';
+    cDir.textContent = email;
+    cAbrir.href = 'mailto:' + email;
+    cCopiar.textContent = 'Copiar';
+    abrirTarjeta(contacto, a, cAbrir);
+  }));
+  cCopiar.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(cDir.textContent); cCopiar.textContent = 'Copiado ✓'; }
+    catch { getSelection().selectAllChildren(cDir); cCopiar.textContent = 'Seleccionado: cópialo'; }
+  });
+
   // Press kit: lluvia de ventanas de error, rollo virus
   const virus = document.getElementById('virus');
   const tplWin = document.getElementById('ventana');
   const revista = document.querySelector('.revista');
   const titulos = ['presskit.exe', 'ERROR 404', 'press_kit_FINAL_v2.pdf', 'Advertencia del sistema', 'presskit.exe no responde', 'skinyz_presskit.zip', 'Error crítico', 'ERROR 404'];
-  let zTop = 1, timers = [];
+  let zTop = 1, timers = [], origenWin = null;
 
   function alFrente(w) {
     w.style.zIndex = ++zTop;
@@ -474,7 +859,7 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
   function cerrarTodo() {
     timers.forEach(clearTimeout); timers = [];
     virus.replaceChildren(); virus.classList.remove('on');
-    revista.focus();
+    origenWin?.focus({ preventScroll: true });
   }
 
   function ventana(i, total) {
@@ -489,11 +874,22 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     if (i % 4 === 3) { x = Math.random() * (W - ww); y = Math.random() * (H - wh); }
     w.style.left = Math.max(0, Math.min(W - ww, x)) + 'px';
     w.style.top = Math.max(0, Math.min(H - wh, y)) + 'px';
-    alFrente(w);
+    montar(w);
+    w.querySelector('.ok').addEventListener('click', () => quitar(w));
+    const cop = w.querySelector('.cop');
+    cop.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText('david@skinyz.com'); cop.textContent = 'Copiado ✓'; }
+      catch { cop.textContent = 'david@skinyz.com'; }
+      setTimeout(() => cop.textContent = 'Copiar email', 2000);
+    });
+    return w;
+  }
 
+  // Comportamiento común de las ventanas: traer al frente, cerrar, minimizar, ampliar y arrastrar
+  function montar(w) {
+    alFrente(w);
     w.addEventListener('pointerdown', () => alFrente(w));
     w.querySelector('.cer').addEventListener('click', () => quitar(w));
-    w.querySelector('.ok').addEventListener('click', () => quitar(w));
     w.querySelector('.min').addEventListener('click', () => { w.hidden = true; revisar(); });
     w.querySelector('.amp').addEventListener('click', () => {
       const m = w.classList.toggle('max');
@@ -501,18 +897,11 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
       w.querySelector('.amp').setAttribute('aria-label', m ? 'Restaurar' : 'Ampliar');
       alFrente(w);
     });
-    const cop = w.querySelector('.cop');
-    cop.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText('david@skinyz.com'); cop.textContent = 'Copiado ✓'; }
-      catch { cop.textContent = 'david@skinyz.com'; }
-      setTimeout(() => cop.textContent = 'Copiar email', 2000);
-    });
-
     // arrastrar por la barra
     const barra = w.querySelector('.barra');
     barra.addEventListener('pointerdown', e => {
       if (e.target.closest('button') || w.classList.contains('max')) return;
-      const ox = e.clientX - w.offsetLeft, oy = e.clientY - w.offsetTop;
+      const ox = e.clientX - w.offsetLeft, oy = e.clientY - w.offsetTop, ww = w.offsetWidth;
       barra.setPointerCapture(e.pointerId);
       const mover = ev => {
         w.style.left = Math.max(-ww + 80, Math.min(innerWidth - 80, ev.clientX - ox)) + 'px';
@@ -523,11 +912,76 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
       barra.addEventListener('pointerup', soltar);
       barra.addEventListener('pointercancel', soltar);
     });
+  }
+
+  // iPod: una sola ventana de navegador con el selector de plataforma
+  const ipod = document.querySelector('.ipod');
+  const tplMusica = document.getElementById('ventana-musica');
+  function abrirVentana(tpl, origen, foco) {
+    if (virus.classList.contains('on')) return null;
+    origenWin = origen;
+    virus.classList.add('on');
+    const w = tpl.content.firstElementChild.cloneNode(true);
+    virus.appendChild(w);
+    w.style.left = Math.max(0, (innerWidth - w.offsetWidth) / 2) + 'px';
+    w.style.top = Math.max(8, (innerHeight - w.offsetHeight) / 2.4) + 'px';
+    montar(w);
+    w.querySelector(foco)?.focus({ preventScroll: true });
     return w;
   }
+  const abrirMusica = () => abrirVentana(tplMusica, ipod, '.sp');
+  ipod.addEventListener('click', abrirMusica);
+  ipod.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirMusica(); } });
+
+  // Tele rota: estática de fondo
+  (() => {
+    const c = document.querySelector('.tv canvas'), ctx = c.getContext('2d');
+    const img = ctx.createImageData(c.width, c.height), d = img.data;
+    const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let banda = 0;
+    function cuadro() {
+      banda = (banda + 3) % (c.height + 30);
+      for (let y = 0, i = 0; y < c.height; y++) {
+        const extra = Math.abs(y - banda) < 8 ? 50 : 0, linea = y % 2 ? .82 : 1;
+        for (let x = 0; x < c.width; x++, i += 4) {
+          const v = Math.min(255, (Math.random() * 200 + 20 + extra) * linea);
+          d[i] = v * .95; d[i + 1] = v; d[i + 2] = v * 1.04; d[i + 3] = 255;
+        }
+      }
+      ctx.putImageData(img, 0, 0);
+    }
+    cuadro();
+    if (quieto) return;
+    setInterval(() => { if (!document.hidden) cuadro(); }, 70);
+  })();
+
+  // Caja de merch: ficha de producto (agotado)
+  const caja = document.querySelector('.caja');
+  const tplMerch = document.getElementById('ventana-merch');
+  function abrirMerch() {
+    const w = abrirVentana(tplMerch, caja, '.tallas button');
+    if (!w) return;
+    const principal = w.querySelector('.principal img');
+    w.querySelectorAll('.minis button').forEach(b => b.addEventListener('click', () => {
+      w.querySelectorAll('.minis button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      principal.src = b.dataset.src; principal.alt = b.dataset.alt;
+    }));
+    const sel = w.querySelector('.sel'), aviso = w.querySelector('.aviso');
+    w.querySelectorAll('.tallas button').forEach(b => b.addEventListener('click', () => {
+      w.querySelectorAll('.tallas button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      sel.textContent = b.textContent;
+      aviso.textContent = `Talla ${b.textContent} agotada.`;
+    }));
+    w.querySelector('.comprar').addEventListener('click', () => {
+      aviso.textContent = 'Lo sentimos: SKINYZ CREW TEE está agotada en todas las tallas.';
+    });
+  }
+  caja.addEventListener('click', abrirMerch);
+  caja.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirMerch(); } });
 
   function infectar() {
     if (virus.classList.contains('on')) return;
+    origenWin = revista;
     virus.classList.add('on');
     const total = innerWidth < 600 ? 10 : 16;
     const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -542,6 +996,7 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
   revista.addEventListener('click', infectar);
   revista.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); infectar(); } });
   addEventListener('keydown', e => { if (e.key === 'Escape' && virus.classList.contains('on')) cerrarTodo(); });
+  virus.addEventListener('click', e => { if (e.target === virus) cerrarTodo(); });
 
   // Tocar al DJ abre Isi Run
   const juego = document.getElementById('juego');
@@ -572,7 +1027,7 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     const W = innerWidth, H = innerHeight;
     const ancho = W / H > .62;
     const barra = screen.height - Math.min(visible, H);
-    const sangra = barrasTransparentes && !ancho && barra > 0;
+    const sangra = barrasTransparentes && W < H && barra > 0;
     document.documentElement.classList.toggle('sangra', sangra);
     if (sangra) { encajarBajoBarras(W, barra); return; }
     cielo.style.cssText = '';
@@ -582,15 +1037,17 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     escena.style.width = w + 'px';
     escena.style.left = (W - w) / 2 + 'px';
     escena.style.top = (H - h) * (ancho ? .5 : .4) + 'px';
-    escena.style.setProperty('--rw', w * .19 + 'px');
+    escena.style.setProperty('--rw', w * .125 + 'px');
+    escena.style.setProperty('--tw', w * .27 + 'px');
+    escena.style.setProperty('--cw', w * .19 + 'px');
   }
-  // La revista y el booking quedan entre las barras; el suelo sigue por arriba y por abajo
+  // Todo lo que se toca queda entre las barras; el suelo sigue por fuera, en espejo para que no se note la unión
   function encajarBajoBarras(W, barra) {
     visible = screen.height - barra;
     document.body.classList.remove('ancho');
-    const h = Math.max(W * 2576 / 1449, (visible - 10) / .906), w = h * 1449 / 2576;
+    const h = (visible - 10) / .906, w = h * 1449 / 2576;
     const left = (W - w) / 2;
-    const top = barra + Math.max(2 - h * .034, (visible - h) * .4);
+    const top = barra + 2 - h * .034;
     const total = visible + barra * 2;
     const raiz = document.documentElement.style;
     raiz.setProperty('--total', total + 'px');
@@ -598,11 +1055,20 @@ html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scroll
     escena.style.width = w + 'px';
     escena.style.left = left + 'px';
     escena.style.top = top + 'px';
-    escena.style.setProperty('--rw', w * .19 + 'px');
+    escena.style.setProperty('--rw', w * .125 + 'px');
+    escena.style.setProperty('--tw', w * .27 + 'px');
+    escena.style.setProperty('--cw', w * .19 + 'px');
     cielo.style.cssText = `left:${-left}px;top:${-top}px;width:${W}px`;
     scrollTo(0, barra);
   }
   if (barrasTransparentes) {
+    for (const x of [-1, 0, 1]) for (const y of [-1, 0, 1]) {
+      if (!x && !y) continue;
+      const e = document.createElement('div');
+      e.className = 'espejo';
+      e.style.cssText = `left:calc(${x} * (100% - 1px));top:calc(${y} * (100% - 1px));transform:scale(${x ? -1 : 1},${y ? -1 : 1})`;
+      escena.prepend(e);
+    }
     history.scrollRestoration = 'manual';
     addEventListener('pageshow', encajar);
   }
