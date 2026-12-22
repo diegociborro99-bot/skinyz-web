@@ -236,6 +236,7 @@ const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
+  '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
   '.js': 'text/javascript; charset=utf-8',
@@ -254,6 +255,14 @@ http.createServer((req, res) => {
   }
 
   if (urlPath === '/api/booking') return handleBooking(req, res);
+
+  // la landing usa rutas relativas: necesita la barra final
+  if (urlPath === '/landing') {
+    const query = (req.url.split('?')[1] || '');
+    res.writeHead(302, { Location: '/landing/' + (query ? '?' + query : '') });
+    return res.end();
+  }
+  if (urlPath === '/landing/') urlPath = '/landing/index.html';
 
   let file = path.normalize(path.join(ROOT, urlPath));
   if (!file.startsWith(ROOT)) {
