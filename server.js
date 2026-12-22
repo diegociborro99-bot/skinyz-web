@@ -256,13 +256,12 @@ http.createServer((req, res) => {
 
   if (urlPath === '/api/booking') return handleBooking(req, res);
 
-  // la landing usa rutas relativas: necesita la barra final
-  if (urlPath === '/landing') {
-    const query = (req.url.split('?')[1] || '');
-    res.writeHead(302, { Location: '/landing/' + (query ? '?' + query : '') });
+  // la portada es index.html (la landing); la web 3D con el formulario vive en /booking
+  if (urlPath === '/booking' || urlPath === '/booking/') urlPath = '/booking.html';
+  if (urlPath === '/landing' || urlPath === '/landing/') {
+    res.writeHead(302, { Location: '/' });
     return res.end();
   }
-  if (urlPath === '/landing/') urlPath = '/landing/index.html';
 
   let file = path.normalize(path.join(ROOT, urlPath));
   if (!file.startsWith(ROOT)) {

@@ -1,6 +1,6 @@
 # SKINYZ — Deploy a Railway
 
-La web es `index.html` y `server.js` la sirve (Node puro, sin dependencias) y además envía los correos de booking.
+La portada (`/`) es `index.html`, con sus imágenes en `landing/`; la web 3D con el formulario y el juego es `booking.html` (`/booking`). `server.js` las sirve (Node puro, sin dependencias) y además envía los correos de booking.
 
 ## Correos con plantilla SKINYZ (Resend)
 
