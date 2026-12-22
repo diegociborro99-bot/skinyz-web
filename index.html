@@ -82,6 +82,7 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 #juego::backdrop{background:rgba(40,0,20,.35)}
 #juego canvas{display:block;width:100%;height:clamp(200px,34vh,260px);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;outline:none}
 #virus{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden}
+#virus:not(.on){display:none}
 #virus.on{pointer-events:auto;background:rgba(40,0,20,.12)}
 .win{position:absolute;width:min(360px,88vw);background:#ffe3f0;color:#2a0016;font:14px/1.35 Tahoma,Verdana,"Segoe UI",sans-serif;
   border:2px solid;border-color:#fff #8a1d55 #8a1d55 #fff;box-shadow:1px 1px 0 #3d0021,6px 8px 18px rgba(0,0,0,.35);animation:pop .18s ease-out}
@@ -112,6 +113,16 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 .nube,.avion{position:absolute;top:0;left:0;will-change:transform}
 .avion svg{display:block;width:100%;height:100%;fill:#0b0c10}
 @media (prefers-reduced-motion:reduce){#cielo{display:none}}
+/* Safari con barras transparentes: la página mide más que la ventana y el suelo sigue por debajo de ellas */
+.espejo,#ancla{display:none}
+html.sangra{overflow:hidden auto;height:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.sangra body{position:relative;overflow:clip;height:var(--total)}
+.sangra #escena{position:absolute}
+.sangra #cielo{position:absolute;inset:auto;height:var(--total)}
+.sangra #ancla{display:block;position:absolute;top:var(--barra);height:1px;width:1px;scroll-snap-align:start}
+.sangra .espejo{display:block;position:absolute;left:0;width:100%;height:100%;background:url(/landing/fondo.webp) 0 0/100% 100%;transform:scaleY(-1);pointer-events:none}
+.espejo.arriba{bottom:calc(100% - 1px)}
+.espejo.abajo{top:calc(100% - 1px)}
 </style>
 </head>
 <body>
@@ -129,7 +140,10 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
   <div class="barra"><span>isi_run.exe</span><button type="button" class="cer" aria-label="Cerrar">✕</button></div>
   <canvas tabindex="0" autofocus aria-label="Isi Run: el dinosaurio con la cara de Skinyz salta cactus. Pulsa espacio o toca para jugar."></canvas>
 </dialog>
+<div id="ancla" aria-hidden="true"></div>
 <div id="escena">
+  <div class="espejo arriba" aria-hidden="true"></div>
+  <div class="espejo abajo" aria-hidden="true"></div>
   <img src="/landing/fondo.webp" width="1449" height="2576" fetchpriority="high" alt="Skinyz con chaqueta amarilla tumbado sobre el cemento junto a una bicicleta">
   <button class="dj" type="button" aria-haspopup="dialog" aria-label="Jugar a Isi Run"></button>
   <a class="movil" href="https://www.instagram.com/skinyz?gwpx=MXA5dWpqN29tOGwwMw==" target="_blank" rel="noopener" aria-label="Instagram de Skinyz">
@@ -549,9 +563,19 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
   // Encaja la foto (y lo que hay sobre ella) en la pantalla:
   // cubre la pantalla en vertical, y se ve entera en pantallas anchas
   const escena = document.getElementById('escena');
+  // Safari 26+ en iPhone deja ver la página por detrás de sus barras. Los navegadores
+  // de dentro de Instagram y similares no llevan "Version/", y se quedan como estaban.
+  const ua = navigator.userAgent;
+  const barrasTransparentes = /iPhone/.test(ua) && /Safari\//.test(ua) && +(ua.match(/Version\/(\d+)/) || [])[1] >= 26;
+  let visible = Infinity;                            // alto con las barras desplegadas
   function encajar() {
     const W = innerWidth, H = innerHeight;
     const ancho = W / H > .62;
+    const barra = screen.height - Math.min(visible, H);
+    const sangra = barrasTransparentes && !ancho && barra > 0;
+    document.documentElement.classList.toggle('sangra', sangra);
+    if (sangra) { encajarBajoBarras(W, barra); return; }
+    cielo.style.cssText = '';
     document.body.classList.toggle('ancho', ancho);
     const k = ancho ? Math.min(W / 1449, H / 2576) : Math.max(W / 1449, H / 2576);
     const w = 1449 * k, h = 2576 * k;
@@ -559,6 +583,28 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
     escena.style.left = (W - w) / 2 + 'px';
     escena.style.top = (H - h) * (ancho ? .5 : .4) + 'px';
     escena.style.setProperty('--rw', w * .19 + 'px');
+  }
+  // La revista y el booking quedan entre las barras; el suelo sigue por arriba y por abajo
+  function encajarBajoBarras(W, barra) {
+    visible = screen.height - barra;
+    document.body.classList.remove('ancho');
+    const h = Math.max(W * 2576 / 1449, (visible - 10) / .906), w = h * 1449 / 2576;
+    const left = (W - w) / 2;
+    const top = barra + Math.max(2 - h * .034, (visible - h) * .4);
+    const total = visible + barra * 2;
+    const raiz = document.documentElement.style;
+    raiz.setProperty('--total', total + 'px');
+    raiz.setProperty('--barra', barra + 'px');
+    escena.style.width = w + 'px';
+    escena.style.left = left + 'px';
+    escena.style.top = top + 'px';
+    escena.style.setProperty('--rw', w * .19 + 'px');
+    cielo.style.cssText = `left:${-left}px;top:${-top}px;width:${W}px`;
+    scrollTo(0, barra);
+  }
+  if (barrasTransparentes) {
+    history.scrollRestoration = 'manual';
+    addEventListener('pageshow', encajar);
   }
   encajar();
   let rz = 0;
