@@ -73,6 +73,14 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 .pelota:focus-visible{transform:translate(-50%,-50%) rotate(12deg) scale(1.08);filter:brightness(1.06)}
 @media (hover:hover){.pelota:hover{transform:translate(-50%,-50%) rotate(12deg) scale(1.08);filter:brightness(1.06)}}
 .pelota:focus-visible{outline:2px solid #fff}
+.dj{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  clip-path:polygon(42.1% 20.7%,48.4% 20.7%,51.2% 22.2%,52.0% 27.8%,57.3% 28.3%,63.8% 33.3%,75.7% 43.3%,76.8% 49.8%,72.1% 50.7%,69.7% 47.6%,63.8% 47.8%,64.8% 57.8%,75.7% 77.2%,80.0% 81.7%,65.8% 82.0%,55.9% 76.7%,48.4% 61.7%,39.7% 82.0%,11.5% 82.0%,11.5% 78.1%,20.3% 76.7%,28.2% 62.2%,31.2% 50.0%,37.1% 47.8%,28.2% 46.4%,23.3% 46.4%,20.3% 42.2%,22.3% 32.2%,31.2% 28.3%,38.1% 23.9%)}
+.dj:focus-visible{outline:none;background:rgba(255,255,255,.22)}
+.tocame{animation:aparece 1.2s 4s both}
+@keyframes aparece{from{opacity:0}}
+#juego{position:fixed;inset:0;margin:auto;width:min(720px,94vw);height:fit-content;max-width:none;padding:0;color:#2a0016}
+#juego::backdrop{background:rgba(40,0,20,.35)}
+#juego canvas{display:block;width:100%;height:clamp(200px,34vh,260px);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;outline:none}
 #virus{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden}
 #virus.on{pointer-events:auto;background:rgba(40,0,20,.12)}
 .win{position:absolute;width:min(360px,88vw);background:#ffe3f0;color:#2a0016;font:14px/1.35 Tahoma,Verdana,"Segoe UI",sans-serif;
@@ -97,7 +105,7 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
 @media (pointer:coarse){.win .barra button{width:34px;height:30px}}
 .win button:focus-visible{outline:1px dotted #2a0016;outline-offset:-5px}
 @keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
-@media (prefers-reduced-motion:reduce){.win{animation:none}}
+@media (prefers-reduced-motion:reduce){.win,.tocame{animation:none}}
 .tiza{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;will-change:transform}
 .tiza text{font:52px "Gloria Hallelujah",cursive}
 #cielo{position:fixed;inset:0;pointer-events:none;overflow:hidden}
@@ -117,8 +125,13 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
     <div class="bots"><button type="button" class="cop">Copiar email</button><button type="button" class="ok">Aceptar</button></div>
   </div>
 </template>
+<dialog id="juego" class="win arriba" aria-label="Isi Run">
+  <div class="barra"><span>isi_run.exe</span><button type="button" class="cer" aria-label="Cerrar">✕</button></div>
+  <canvas tabindex="0" autofocus aria-label="Isi Run: el dinosaurio con la cara de Skinyz salta cactus. Pulsa espacio o toca para jugar."></canvas>
+</dialog>
 <div id="escena">
   <img src="/landing/fondo.webp" width="1449" height="2576" fetchpriority="high" alt="Skinyz con chaqueta amarilla tumbado sobre el cemento junto a una bicicleta">
+  <button class="dj" type="button" aria-haspopup="dialog" aria-label="Jugar a Isi Run"></button>
   <a class="movil" href="https://www.instagram.com/skinyz?gwpx=MXA5dWpqN29tOGwwMw==" target="_blank" rel="noopener" aria-label="Instagram de Skinyz">
     <img src="/landing/instagram.webp" alt="" decoding="async">
   </a>
@@ -294,6 +307,11 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
       <text x="1135" y="1568" text-anchor="middle" fill="#f2f0ea" stroke="none" transform="rotate(-7 1135 1555)">instagram</text>
       <path d="M1052 1508C1045 1468 1078 1432 1120 1414"/>
       <path d="M1092 1406L1120 1414L1103 1437"/>
+      <g class="tocame">
+        <text x="968" y="690" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:44px" transform="rotate(-6 968 680)">tócame</text>
+        <path d="M876 668C840 650 812 640 780 640"/>
+        <path d="M800 624L780 640L802 656"/>
+      </g>
       <text x="292" y="1596" text-anchor="middle" fill="#f2f0ea" stroke="none" style="font-size:48px" transform="rotate(7 292 1585)">spotify</text>
       <path d="M335 1534C350 1494 336 1452 305 1428"/>
       <path d="M331 1423L305 1428L316 1452"/>
@@ -510,6 +528,23 @@ html,body{height:100%;background:#3a3631;overflow:hidden}
   revista.addEventListener('click', infectar);
   revista.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); infectar(); } });
   addEventListener('keydown', e => { if (e.key === 'Escape' && virus.classList.contains('on')) cerrarTodo(); });
+
+  // Tocar al DJ abre Isi Run
+  const juego = document.getElementById('juego');
+  const lienzo = juego.querySelector('canvas');
+  let parar = null;
+  document.querySelector('.dj').addEventListener('click', async () => {
+    if (juego.open) return;
+    juego.showModal();
+    lienzo.focus();
+    try {
+      const { montar } = await import('/landing/isi-run.js');
+      if (juego.open && !parar) parar = montar(lienzo);
+    } catch { location.href = '/booking'; }          // allí también está el juego
+  });
+  juego.querySelector('.cer').addEventListener('click', () => juego.close());
+  juego.addEventListener('click', e => { if (e.target === juego) juego.close(); });
+  juego.addEventListener('close', () => { if (parar) { parar(); parar = null; } });
 
   // Encaja la foto (y lo que hay sobre ella) en la pantalla:
   // cubre la pantalla en vertical, y se ve entera en pantallas anchas
